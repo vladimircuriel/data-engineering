@@ -1,0 +1,192 @@
+,Country,GDP_USD_millions,GDP_USD_billions
+0,United States,26854599,26854.6
+1,China,19373586,19373.59
+2,Japan,4409738,4409.74
+3,Germany,4308854,4308.85
+4,India,3736882,3736.88
+5,United Kingdom,3158938,3158.94
+6,France,2923489,2923.49
+7,Italy,2169745,2169.74
+8,Canada,2089672,2089.67
+9,Brazil,2081235,2081.24
+10,Russia,2062649,2062.65
+11,South Korea,1721909,1721.91
+12,Australia,1707548,1707.55
+13,Mexico,1663164,1663.16
+14,Spain,1492432,1492.43
+15,Indonesia,1391778,1391.78
+16,Netherlands,1080880,1080.88
+17,Saudi Arabia,1061902,1061.9
+18,Turkey,1029303,1029.3
+19,Switzerland,869601,869.6
+20,Taiwan,790728,790.73
+21,Poland,748887,748.89
+22,Argentina,641102,641.1
+23,Belgium,624248,624.25
+24,Sweden,599052,599.05
+25,Ireland,594095,594.1
+26,Thailand,574231,574.23
+27,Norway,554105,554.1
+28,Israel,539223,539.22
+29,Singapore,515548,515.55
+30,Austria,515199,515.2
+31,Nigeria,506601,506.6
+32,United Arab Emirates,498978,498.98
+33,Vietnam,449094,449.09
+34,Malaysia,447026,447.03
+35,Philippines,440901,440.9
+36,Bangladesh,420516,420.52
+37,Denmark,405626,405.63
+38,South Africa,399015,399.02
+39,Hong Kong,382854,382.85
+40,Egypt,378110,378.11
+41,Iran,367970,367.97
+42,Chile,358557,358.56
+43,Romania,348902,348.9
+44,Colombia,334689,334.69
+45,Czech Republic,330483,330.48
+46,Finland,301670,301.67
+47,Peru,268235,268.24
+48,Iraq,267893,267.89
+49,Portugal,267721,267.72
+50,New Zealand,251969,251.97
+51,Kazakhstan,245695,245.7
+52,Greece,239300,239.3
+53,Qatar,219570,219.57
+54,Algeria,206007,206.01
+55,Hungary,188505,188.5
+56,Kuwait,164713,164.71
+57,Ethiopia,156083,156.08
+58,Ukraine,148712,148.71
+59,Morocco,138781,138.78
+60,Slovakia,127533,127.53
+61,Ecuador,121291,121.29
+62,Dominican Republic,121289,121.29
+63,Puerto Rico,120838,120.84
+64,Kenya,118130,118.13
+65,Angola,117877,117.88
+66,Oman,104902,104.9
+67,Guatemala,102309,102.31
+68,Bulgaria,100635,100.64
+69,Venezuela,96628,96.63
+70,Uzbekistan,92332,92.33
+71,Luxembourg,86971,86.97
+72,Tanzania,85421,85.42
+73,Turkmenistan,82649,82.65
+74,Croatia,78881,78.88
+75,Lithuania,78346,78.35
+76,Costa Rica,77777,77.78
+77,Uruguay,77313,77.31
+78,Panama,77257,77.26
+79,Ivory Coast,77047,77.05
+80,Serbia,73961,73.96
+81,Belarus,73543,73.54
+82,Azerbaijan,70030,70.03
+83,DR Congo,69474,69.47
+84,Slovenia,68108,68.11
+85,Ghana,66622,66.62
+86,Myanmar,63988,63.99
+87,Jordan,52061,52.06
+88,Tunisia,49815,49.82
+89,Uganda,49792,49.79
+90,Cameroon,48625,48.62
+91,Latvia,47398,47.4
+92,Sudan,46705,46.7
+93,Libya,46297,46.3
+94,Bolivia,46097,46.1
+95,Bahrain,44870,44.87
+96,Paraguay,42820,42.82
+97,Nepal,42097,42.1
+98,Estonia,41551,41.55
+99,Macau,35841,35.84
+100,El Salvador,33752,33.75
+101,Honduras,32860,32.86
+102,Papua New Guinea,31362,31.36
+103,Senegal,31221,31.22
+104,Cyprus,30864,30.86
+105,Cambodia,30628,30.63
+106,Zimbabwe,29931,29.93
+107,Zambia,29272,29.27
+108,Iceland,28625,28.62
+109,Bosnia and Herzegovina,28488,28.49
+110,Trinidad and Tobago,28223,28.22
+111,Georgia,27947,27.95
+112,Haiti,26580,26.58
+113,Armenia,23725,23.72
+114,Guinea,23330,23.33
+115,Burkina Faso,21076,21.08
+116,Mali,20776,20.78
+117,Gabon,20330,20.33
+118,Albania,20177,20.18
+119,Mozambique,19909,19.91
+120,Palestine,19206,19.21
+121,Botswana,19572,19.57
+122,Yemen,19529,19.53
+123,Malta,19405,19.4
+124,Benin,19236,19.24
+125,Nicaragua,17287,17.29
+126,Jamaica,17254,17.25
+127,Mongolia,16908,16.91
+128,Niger,16617,16.62
+129,Guyana,16309,16.31
+130,Brunei,15988,15.99
+131,Madagascar,15969,15.97
+132,Moldova,15829,15.83
+133,North Macedonia,15278,15.28
+134,Equatorial Guinea,15099,15.1
+135,Mauritius,14570,14.57
+136,Bahamas,14114,14.11
+137,Laos,14091,14.09
+138,Namibia,13486,13.49
+139,Rwanda,13149,13.15
+140,Congo,13031,13.03
+141,Tajikistan,12796,12.8
+142,Kyrgyzstan,12309,12.31
+143,Chad,11962,11.96
+144,Malawi,11277,11.28
+145,Mauritania,10966,10.97
+146,Kosovo,9990,9.99
+147,Togo,9001,9.0
+148,Somalia,8738,8.74
+149,Montenegro,7027,7.03
+150,South Sudan,7012,7.01
+151,Maldives,7004,7.0
+152,Barbados,6117,6.12
+153,Fiji,5385,5.38
+154,Eswatini,4824,4.82
+155,Liberia,4375,4.38
+156,Djibouti,3916,3.92
+157,Andorra,3669,3.67
+158,Aruba,3633,3.63
+159,Sierra Leone,3520,3.52
+160,Suriname,3470,3.47
+161,Burundi,3234,3.23
+162,Belize,3162,3.16
+163,Central African Republic,2736,2.74
+164,Bhutan,2683,2.68
+165,Eritrea,2666,2.67
+166,Lesotho,2584,2.58
+167,Cape Verde,2468,2.47
+168,Gambia,2277,2.28
+169,Saint Lucia,2262,2.26
+170,East Timor,1988,1.99
+171,Seychelles,1950,1.95
+172,Guinea-Bissau,1887,1.89
+173,Antigua and Barbuda,1864,1.86
+174,San Marino,1807,1.81
+175,Solomon Islands,1701,1.7
+176,Comoros,1348,1.35
+177,Grenada,1274,1.27
+178,Vanuatu,1064,1.06
+179,Saint Kitts and Nevis,1052,1.05
+180,Saint Vincent and the Grenadines,1039,1.04
+181,Samoa,898,0.9
+182,Dominica,681,0.68
+183,São Tomé and Príncipe,625,0.62
+184,Tonga,541,0.54
+185,Micronesia,456,0.46
+186,Marshall Islands,291,0.29
+187,Palau,262,0.26
+188,Kiribati,248,0.25
+189,Nauru,151,0.15
+190,Tuvalu,65,0.06
